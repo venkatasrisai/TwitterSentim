@@ -1,0 +1,9 @@
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+wordcloud
+streamlit
+streamlit-pdf-viewer
+plotly
